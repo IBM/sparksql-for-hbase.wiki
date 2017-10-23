@@ -1,0 +1,65 @@
+# Short Name
+
+using Spark SQL to access NOSQL HBase Tables
+
+# Short Description
+
+Learn how to use Spark SQL and HSpark connector package to create / query data tables that reside in HBase region servers
+
+# Offering Type
+
+Cognitive
+
+# Introduction
+
+Apache HBase is an open source, NOSQL distributed database which runs on top of the Hadoop Distributed File System (HDFS), and is well-suited for faster read/write operations on large datasets with high throughput and low input/output latency. But, unlike relational and traditional databases, HBase lacks support for SQL scripting, data types, etc., and requires the Java API to achieve the equivalent functionality.
+
+This journey is intended to provide application developers familiar with SQL, the ability to access HBase data tables using the same SQL commands. You will quickly learn how to create and query the data tables by using Apache Spark SQL and the HSpark connector package. This allows you to take advantage of the significant performance gains from using HBase without having to learn the Java APIs required to traditionally access the HBase data tables.
+
+# Authors
+
+By [Bo Meng](https://github.com/bomeng) and [Rich Hagarty](https://developer.ibm.com/code/advocates/rich.hagarty/)
+
+# Code
+
+* https://github.com/IBM/sparksql-for-hbase
+
+# Demo
+
+* N/A
+
+# Video
+
+COMING!!!
+
+# Overview
+
+
+When you have completed this journey, you will understand how to:
+
+* Install and configure Apache Spark and HSpark connector.
+* Learn to create metadata for tables in Apache HBase.
+* Write Spark SQL queries to retrieve HBase data for analysis.
+
+# Flow
+
+![](https://github.com/IBM/sparksql-for-hbase/blob/master/doc/source/images/architecture.png)
+
+# Included components
+
+* [Apache Spark](https://spark.apache.org): An open-source, fast and general-purpose cluster computing system.
+* [Apache HBase](https://hbase.apache.org): A distribute key/value data store built to run on top of HDFS.
+* [HSpark](https://github.com/bomeng/HSpark): Provides access to HBase using SparkSQL.
+
+# Featured technologies
+
+* [Data Science](https://medium.com/ibm-data-science-experience/): Systems and scientific methods to analyze
+structured and unstructured data in order to extract knowledge and insights.
+* [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be
+applied to disparate solution spaces to deliver disruptive technologies.
+
+# Blog
+
+COMING!!!
+
+# Links
