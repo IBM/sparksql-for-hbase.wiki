@@ -1,6 +1,6 @@
 # Short Name
 
-using Spark SQL to access NOSQL HBase Tables
+Using Spark SQL to access NOSQL HBase Tables
 
 # Short Description
 
