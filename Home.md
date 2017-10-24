@@ -34,7 +34,8 @@ COMING!!!
 
 # Overview
 
-
+HSpark provides a new approach to supporting HBase. It leverages the unified big data processing engine of Spark, while also providing native SQL access to HBase data tables. 
+  
 When you have completed this journey, you will understand how to:
 
 * Install and configure Apache Spark and HSpark connector.
