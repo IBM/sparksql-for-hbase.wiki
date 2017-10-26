@@ -12,9 +12,7 @@ Cognitive
 
 # Introduction
 
-Apache HBase is an open source, NOSQL distributed database which runs on top of the Hadoop Distributed File System (HDFS), and is well-suited for faster read/write operations on large datasets with high throughput and low input/output latency. But, unlike relational and traditional databases, HBase lacks support for SQL scripting, data types, etc., and requires the Java API to achieve the equivalent functionality.
-
-This journey is intended to provide application developers familiar with SQL, the ability to access HBase data tables using the same SQL commands. You will quickly learn how to create and query the data tables by using Apache Spark SQL and the HSpark connector package. This allows you to take advantage of the significant performance gains from using HBase without having to learn the Java APIs required to traditionally access the HBase data tables.
+This journey is intended to provide application developers familiar with SQL, the ability to access NOSQL HBase data tables using SQL commands. You will quickly learn how to create and query the data tables by using Apache Spark SQL and the HSpark connector package. 
 
 # Authors
 
@@ -33,6 +31,16 @@ By [Bo Meng](https://github.com/bomeng) and [Rich Hagarty](https://developer.ibm
 * https://www.youtube.com/watch?v=E1GPJMn0qF0
 
 # Overview
+
+Apache Spark is an open source big data processing engine that is built for speed, ease of use, and sophisticated analytics.
+
+Apache HBase is a popular open source, NOSQL distributed database which runs on top of the Hadoop Distributed File System (HDFS), and is well-suited for faster read/write operations on large datasets with high throughput and low input/output latency. Like Spark, HBase is built for fast processing of large amounts of data. Spark plus HBase has become a very popular solution for handling big data applications. 
+
+But, unlike relational and traditional databases, HBase lacks support for SQL scripting, data types, etc., and requires the Java API to achieve the equivalent functionality. Not a good option if you want to manage and access your data with SQL.
+
+A solution to this problem is HSpark, which connects to Spark and enables Spark SQL commands to be executed against an HBase data store.
+
+This journey is intended to provide application developers familiar with SQL, the ability to access HBase data tables using the same SQL commands. You will quickly learn how to create and query the data tables by using Apache Spark SQL and the HSpark connector package. This allows you to take advantage of the significant performance gains from using HBase without having to learn the Java APIs required to traditionally access the HBase data tables.
 
 HSpark provides a new approach to supporting HBase. It leverages the unified big data processing engine of Spark, while also providing native SQL access to HBase data tables. 
   
