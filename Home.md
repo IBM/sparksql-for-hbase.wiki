@@ -46,6 +46,11 @@ When you have completed this journey, you will understand how to:
 
 ![](https://github.com/IBM/sparksql-for-hbase/blob/master/doc/source/images/architecture.png)
 
+1. Set up the environment (Apache Spark, Apache HBase, and HSpark).
+2. Create the tables using HSpark.
+3. Load the data into the tables.
+4. Query the data using HSpark Shell.
+
 # Included components
 
 * [Apache Spark](https://spark.apache.org): An open-source, fast and general-purpose cluster computing system.
