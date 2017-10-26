@@ -30,7 +30,7 @@ By [Bo Meng](https://github.com/bomeng) and [Rich Hagarty](https://developer.ibm
 
 # Video
 
-COMING!!!
+* https://www.youtube.com/watch?v=E1GPJMn0qF0
 
 # Overview
 
@@ -61,6 +61,6 @@ applied to disparate solution spaces to deliver disruptive technologies.
 
 # Blog
 
-COMING!!!
+* https://developer.ibm.com/code/?p=23793
 
 # Links
