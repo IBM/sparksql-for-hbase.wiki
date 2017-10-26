@@ -70,5 +70,7 @@ applied to disparate solution spaces to deliver disruptive technologies.
 
 # Links
 
+* Spark performance: https://databricks.com/blog/2014/11/05/spark-officially-sets-a-new-record-in-large-scale-sorting.html
+* HBase performance: https://blog.cloudera.com/blog/2016/06/new-study-evaluating-apache-hbase-performance-on-modern-storage-media/
 * TPC-DS site: http://www.tpc.org/tpcds/
 * BigSQL blog: https://developer.ibm.com/hadoop/2017/07/13/announcing-bigsql-5-0/
