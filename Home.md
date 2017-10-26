@@ -69,3 +69,6 @@ applied to disparate solution spaces to deliver disruptive technologies.
 * https://developer.ibm.com/code/?p=23793
 
 # Links
+
+* TPC-DS site: http://www.tpc.org/tpcds/
+* BigSQL blog: https://developer.ibm.com/hadoop/2017/07/13/announcing-bigsql-5-0/
