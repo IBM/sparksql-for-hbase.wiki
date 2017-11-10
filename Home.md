@@ -74,7 +74,7 @@ applied to disparate solution spaces to deliver disruptive technologies.
 
 # Blog
 
-* https://developer.ibm.com/code/?p=23793
+* https://developer.ibm.com/code/?p=23602&preview=true
 
 # Links
 
